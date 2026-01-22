@@ -121,3 +121,5 @@ Product quality is consistent across outlet types (similar ratings)
 📌 Resume Line (ATS-Friendly)
 
 “Cleaned and transformed retail sales data and developed an interactive Power BI dashboard to analyze sales trends, outlet performance, and product demand, providing actionable business insights.”
+
+live Project Dashoboard Link : https://app.powerbi.com/links/LycieJggkk?ctid=2145b90d-af2a-43cb-b93b-fa836c9b4b84&pbi_source=linkShare
